@@ -53,8 +53,6 @@ The project is currently in its conceptualization and architectural definition p
 
 ## License
 
-## License
-
 MediaForge is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
 
 You are free to use, study, modify, and distribute this software under the terms and conditions of the GPL-3.0 license.
